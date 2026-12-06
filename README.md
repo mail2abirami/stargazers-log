@@ -1,5 +1,4 @@
 # stargazers-log
-A log of the repositories I've starred
 Project Overview & Strategy
 •	Analyzed global technology trends across programming languages, databases, and cloud platforms using the Stack Overflow Developer Survey dataset to provide data-driven strategic recommendations for a technology consulting organization.
 •	Evaluated current software adoption rates alongside future developer preferences to forecast emerging industry demands and guide client technology stack decisions.
